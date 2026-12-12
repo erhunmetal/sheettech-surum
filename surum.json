@@ -1,0 +1,10 @@
+{
+  "surum": "1.0.12",
+  "tarih": "2026-12-12",
+  "dosya": "SheetTech-1.0.12-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.12-Kurulum.exe",
+  "boyut": 4610481,
+  "sha256": "0954127de3c4c5fa7969f71bf6bab84f3104f034454ae6a41fdc21a4e6622eeb",
+  "notlar": "- Takım halindeki işlerde dizim, fiyat hesaplama aracının yoluyla başlıyor: bir sac tam takımlarla doldurulur, hücre planları yarışır, 0,1° kuralında hücre 1° adımla aranır, iş dolu saclardan kurulur. Twister'da (genel ayarlarınızla, 300 sn) 64 takım tek sacta 2711 mm'de bitiyor (önce 2764 mm). 68 takım iki koşunun ikisinde tek saca sığdı. 70 takım üç koşunun birinde tek saca sığdı (önce 344 + 6 parça) (bölüm 4, \"Takım halindeki işler\").",
+  "imza": "3FaPQ43w-Hj882Cc3cyBlb3WrBQ1G-h8hJTcxgNgE9odjeFZM7p9EYakzYJ2Lts-kKI5eoTe7FtrIuebUSK8Rw"
+}
