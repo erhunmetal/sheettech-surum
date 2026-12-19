@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.22",
+  "surum": "1.0.23",
   "tarih": "2026-12-19",
-  "dosya": "SheetTech-1.0.22-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.22-Kurulum.exe",
-  "boyut": 5167273,
-  "sha256": "ab1556f1dbacc2b2abc45828bc6e252432d14169348545202751abc09da6fa9e",
-  "notlar": "- Yeni Astra dizim motoru varsayılan olarak açık. Önceki motoru kullanmak için Diz adımında Klasik’i seçin.\r\n- Astra, daha fazla parça sığdırmak için farklı yönleri, iç içe geçen sıraları ve takım düzenlerini karşılaştırıyor. Tekrarlanan işlerde önceki uygun düzenleri yeniden değerlendirebiliyor.\r\n- Takım oranı girildiğinde program eklediğiniz sac adediyle sınırlı kalıyor. Örneğin bir sac ekleyip iki parça için *2 ve *1 girdiğinizde yalnızca o saca sığan tam takımlar yerleştiriliyor. Tam takım bulunamazsa önceki dizim korunuyor.\r\n- Otomatik dizimde önizleme ve sonuç, girilen parça adetlerine ve sac stoklarına göre denetleniyor.",
-  "imza": "vUyDmqAy6Lq-5yoIMsu9fRabC6aXQEXlf7pEm0yAu2iAgIf0Vfl1_z9PjGFLBxDKrkiosmtDxWgKbXDG8kyyLw"
+  "dosya": "SheetTech-1.0.23-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.23-Kurulum.exe",
+  "boyut": 5310544,
+  "sha256": "17f7bd820cdb68f1bc3776ab353d08f80b7a6fef85fdf0df84a254ce2d24109a",
+  "notlar": "- Astra, farklı parçaları ikili gruplar halinde iç içe yerleştirip birden fazla dizimi karşılaştırıyor. Tüm sipariş sığdığında sağda daha geniş bir artık şerit bırakmayı deniyor.\n- Yoğun karma siparişlerde hızlı dizim, kayıtlı bir yerleşim veya NC dosyası olmadan da çalışıyor. SheetTech ve Fiyat Hesaplama akışları bu aramayı kullanıyor.\n- Hazırla adımında NC dizimini uygula ile önceki bir programın dizimini mevcut çizimlere aktarabilirsiniz. Çizimler ve adetler korunuyor.\n- Astra bu dizimi hatırlasın ile doğrulanmış tek sac dizimlerini bu bilgisayara kaydedebilirsiniz. Astra tekrar kullanmadan önce adetleri, dönüşleri, parça aralığını ve kenar paylarını denetliyor.",
+  "imza": "r6J0s_0InOOz0qwIxyLTByDpQK-rA-PcCPvG8jQ9aWUtwr3HAYRkwwAvUDT4UEUunjcGKddiUmlPYh_eGpsEEg"
 }
