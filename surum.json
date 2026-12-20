@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.27",
+  "surum": "1.0.28",
   "tarih": "2026-12-20",
-  "dosya": "SheetTech-1.0.27-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.27-Kurulum.exe",
-  "boyut": 7058115,
-  "sha256": "38ed6e2aef61379377b9dbe08acbe4d9679964663bb3c0889ff3e9f4c51a2848",
-  "notlar": "- Astra, eğri parçaların çevresindeki ve sütun aralarındaki boşlukları tarıyor. Küçük parçaları farklı açılarda yeniden yerleştirerek bir tam takım daha sığdırmayı deniyor.\n- Uzun ve ince parçalarda yatay yerleşim öncelikli. Astra, daha çok parça sığdırmak veya kullanılan boyu belirgin ölçüde kısaltmak için bazı parçaları eğik ya da dik yerleştirebiliyor.\n- Dizim özetinde sac ölçüsü ve kullanılan alanın ölçüsü yan yana gösteriliyor. Örneğin Sac: 3000x1500 ve Kullanılan: 2899,5x1300.\n- Diz adımında Ctrl+A açık tabakadaki tüm parçaları seçiyor. Boş alanda sol tuşla soldan sağa sürükleyince çerçevenin içindekiler, sağdan sola sürükleyince çerçeveyle kesişenler de seçiliyor. Görünümü kaydırmak için tekerleğe basılı tutup sürükleyin.\n- Sırala adımında elle veya otomatik olarak sıraya alınan parçalar kırmızı görünüyor. Sıra numaraları çizimin üzerine yazılmıyor.\n- Kenar paylarını tek değerle veya sol, sağ, üst ve alt için ayrı ayrı girebilirsiniz. Sacı dolu alana kırparken geçerli payları koruyabilir veya yalnızca seçili tabaka için değiştirebilirsiniz.\n- Gönder ekranına Fagor 8070 · Örnek NC (deneysel) eklendi. Makine ayarı korunur. Yeni biçimi üretici teyidine kadar yalnızca simülasyon ve kuru deneme için kullanın.",
-  "imza": "r0Vh3WYovc8p0k7LvTG9eYG2VvHq7_rNyFOTzhXsYrFtgQzKgc1Yh9EZ9xSt4moOMWTlWgPNbaUs647rmJDXDw"
+  "dosya": "SheetTech-1.0.28-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.28-Kurulum.exe",
+  "boyut": 7067983,
+  "sha256": "6056670d8ae5ecd78c5e1101aeeb9dc32944a4d133f40e109be1ff25d08b5b61",
+  "notlar": "- İlk dizimden sonra Otomatik diz düğmesi Baştan diz olarak değişir. Yeni arama kilitli parçaları yerinde tutar ve diğer parçaları sıfırdan yerleştirir. Eksikleri diz mevcut yerleşimi korur.\n- Astra her yeni aramada farklı parça sıralarını ve boşluk doldurma seçeneklerini dener. Bu işlem hızlı dizimde ve takım adedi girilen işlerde de geçerlidir.\n- Önizleme yalnızca devam eden aramanın sonuçlarını gösterir. Aynı yerleşim yeniden bulunursa veya daha az parça sığarsa ekranda bilgi verilir. Önceki dizime Ctrl+Z ile dönebilirsiniz.",
+  "imza": "B6AD51EExYd50HWU-6bVFZOTBYDmQrvRXrzZlHWp2TaR7k9qcr5JmxOShzycBkwiCpcLXgNwoy18Q2QG-GJ-Wg"
 }
