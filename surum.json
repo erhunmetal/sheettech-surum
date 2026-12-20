@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.24",
+  "surum": "1.0.25",
   "tarih": "2026-12-20",
-  "dosya": "SheetTech-1.0.24-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.24-Kurulum.exe",
-  "boyut": 5456986,
-  "sha256": "7cf72e339f32818cc78e03f60a908f75b0009e2939b00d4bf7fa78d79cd64de7",
-  "notlar": "- Astra, karma siparişlerde büyük parçaların arasındaki boşluklara farklı türlerden küçük parçalar yerleştiriyor. Eşit adetli adaylarda daha fazla net parça alanı kullanan düzeni öne alıyor.\r\n- Tek tip dikdörtgenlerde farklı yönlerdeki blokları, dairelerde kaydırılmış tam ve kısa sıraları karşılaştırıyor.\r\n- Sipariş sığdığında komşu parçaları birlikte kaydırarak sağda daha geniş bir şerit bırakmayı deniyor.\r\n- Aynı oturumda tekrarlanan işlerde koşulları değişmeyen parçaların tamamlanmış sıra hesaplarını yeniden kullanıyor. Takım oranı, sac adedi, parça aralığı ve kenar payı denetimleri korunuyor.",
-  "imza": "QZ5-aHGPK-oYXH5a-B83EEo-lJmwcMaxq8EIupkeiddHH0iTw17HjI5_nvxzDSL6vEdk5y0eUpompgcnp-JMUg"
+  "dosya": "SheetTech-1.0.25-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.25-Kurulum.exe",
+  "boyut": 5582141,
+  "sha256": "8eb7e77b1c94b901089e74b58d4048687c501866a1aad8daefad148fa9b9af44",
+  "notlar": "- Astra, takım oranlarıyla dizim yaparken tüm sacı farklı parça sıralarıyla enine ve boyuna tarıyor. Aynı tür parçaları gruplar hâlinde de deniyor.\n- Farklı dizimlerin yatay ve dikey bölümlerini birleştiriyor. Sacın ortasında ve sonunda parçaları yeniden düzenleyerek ek takım sığdırmayı deniyor.\n- Önizleme en çok tam takım içeren düzeni koruyor. Takım sayısı eşitse daha kısa boy kullanan dizimi seçiyor.\n- Astra uygun takım dizimlerini bu bilgisayarda hatırlıyor. Aynı işte veya kayıtlı projeyi yeniden açtığınızda yerleşimi güncel kurallara göre doğrulayıp geliştirmeye devam ediyor.",
+  "imza": "nF1PbxGEynSABSOWKEhDzkmIYXAdpaFGzsY6ojESQjAWqvCx-Vd_iRVWbskW8GcAgPKbG_tufJpdDvHqe0Lz-A"
 }
