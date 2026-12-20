@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.23",
-  "tarih": "2026-12-19",
-  "dosya": "SheetTech-1.0.23-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.23-Kurulum.exe",
-  "boyut": 5310544,
-  "sha256": "17f7bd820cdb68f1bc3776ab353d08f80b7a6fef85fdf0df84a254ce2d24109a",
-  "notlar": "- Astra, farklı parçaları ikili gruplar halinde iç içe yerleştirip birden fazla dizimi karşılaştırıyor. Tüm sipariş sığdığında sağda daha geniş bir artık şerit bırakmayı deniyor.\n- Yoğun karma siparişlerde hızlı dizim, kayıtlı bir yerleşim veya NC dosyası olmadan da çalışıyor. SheetTech ve Fiyat Hesaplama akışları bu aramayı kullanıyor.\n- Hazırla adımında NC dizimini uygula ile önceki bir programın dizimini mevcut çizimlere aktarabilirsiniz. Çizimler ve adetler korunuyor.\n- Astra bu dizimi hatırlasın ile doğrulanmış tek sac dizimlerini bu bilgisayara kaydedebilirsiniz. Astra tekrar kullanmadan önce adetleri, dönüşleri, parça aralığını ve kenar paylarını denetliyor.",
-  "imza": "r6J0s_0InOOz0qwIxyLTByDpQK-rA-PcCPvG8jQ9aWUtwr3HAYRkwwAvUDT4UEUunjcGKddiUmlPYh_eGpsEEg"
+  "surum": "1.0.24",
+  "tarih": "2026-12-20",
+  "dosya": "SheetTech-1.0.24-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.24-Kurulum.exe",
+  "boyut": 5456986,
+  "sha256": "7cf72e339f32818cc78e03f60a908f75b0009e2939b00d4bf7fa78d79cd64de7",
+  "notlar": "- Astra, karma siparişlerde büyük parçaların arasındaki boşluklara farklı türlerden küçük parçalar yerleştiriyor. Eşit adetli adaylarda daha fazla net parça alanı kullanan düzeni öne alıyor.\r\n- Tek tip dikdörtgenlerde farklı yönlerdeki blokları, dairelerde kaydırılmış tam ve kısa sıraları karşılaştırıyor.\r\n- Sipariş sığdığında komşu parçaları birlikte kaydırarak sağda daha geniş bir şerit bırakmayı deniyor.\r\n- Aynı oturumda tekrarlanan işlerde koşulları değişmeyen parçaların tamamlanmış sıra hesaplarını yeniden kullanıyor. Takım oranı, sac adedi, parça aralığı ve kenar payı denetimleri korunuyor.",
+  "imza": "QZ5-aHGPK-oYXH5a-B83EEo-lJmwcMaxq8EIupkeiddHH0iTw17HjI5_nvxzDSL6vEdk5y0eUpompgcnp-JMUg"
 }
