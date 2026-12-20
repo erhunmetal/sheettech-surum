@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.25",
+  "surum": "1.0.26",
   "tarih": "2026-12-20",
-  "dosya": "SheetTech-1.0.25-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.25-Kurulum.exe",
-  "boyut": 5582141,
-  "sha256": "8eb7e77b1c94b901089e74b58d4048687c501866a1aad8daefad148fa9b9af44",
-  "notlar": "- Astra, takım oranlarıyla dizim yaparken tüm sacı farklı parça sıralarıyla enine ve boyuna tarıyor. Aynı tür parçaları gruplar hâlinde de deniyor.\n- Farklı dizimlerin yatay ve dikey bölümlerini birleştiriyor. Sacın ortasında ve sonunda parçaları yeniden düzenleyerek ek takım sığdırmayı deniyor.\n- Önizleme en çok tam takım içeren düzeni koruyor. Takım sayısı eşitse daha kısa boy kullanan dizimi seçiyor.\n- Astra uygun takım dizimlerini bu bilgisayarda hatırlıyor. Aynı işte veya kayıtlı projeyi yeniden açtığınızda yerleşimi güncel kurallara göre doğrulayıp geliştirmeye devam ediyor.",
-  "imza": "nF1PbxGEynSABSOWKEhDzkmIYXAdpaFGzsY6ojESQjAWqvCx-Vd_iRVWbskW8GcAgPKbG_tufJpdDvHqe0Lz-A"
+  "dosya": "SheetTech-1.0.26-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.26-Kurulum.exe",
+  "boyut": 6980704,
+  "sha256": "73f7eeee595e108edc22fad9d2fafb4d65fee29cada48279d2fcb8ba866016d3",
+  "notlar": "- Astra uzun ve ince parçaları yatay yerleştirmeye öncelik veriyor. Daha fazla parça veya tam takım sığdırmak için gerektiğinde dikey de yerleştiriyor.\r\n- Durdur, devam eden dizimi ve bekleyen işleri durduruyor. Geçerli sonuç korunuyor. Sayaç ve ilerleme çubuğu arama boyunca güncelleniyor. Dizim sonucunda kullanılan boy ve genişlik birlikte gösteriliyor.\r\n- Yeni ana sayfadan son işlerinize ulaşabilirsiniz. Sade görünüm ve Inter yazı tipi varsayılan oldu. Ayarlar’dan görünümü, yazı tipini ve açık veya koyu temayı seçebilirsiniz.\r\n- Sol ve sağ paneli köşelerindeki simgelerle ayrı ayrı daraltıp açabilirsiniz. Adımlar menüsü açık kalır. Hazırla ekranında sac ekleme ve adet düzenleme yenilendi.\r\n- Kütüphane adımların başında yer alıyor ve tam ekran açılıyor. Parçaları ve dizimleri müşteri, iş veya ürün klasörlerinde saklayabilirsiniz. Çizimleri yeniden adlandırabilir, adetleri olduğu gibi veya sadeleştirerek takım oranına çevirebilirsiniz.\r\n- Parçaları elle yerleştirebilir, otomatik dizimden sonra taşıyıp döndürebilir ve sacı dolu alana kırpabilirsiniz. Sürükleme sırasında önizleme, aralık ve kenar payını koruyan konumda durur.\r\n- Elle sıralarken tıkladığınız veya fareyi basılı tutarak üzerinden geçtiğiniz parçalar kırmızı görünür. Kalanı otomatik sırala komutu elle seçilen sırayı korur.\r\n- Ayarlar’dan Aptos yazı tipini seçebilirsiniz. NC dosya adında ön eki, basamak sayısını ve sıradaki numarayı belirleyebilirsiniz. İptal ettiğiniz kayıtta numara ilerlemez.",
+  "imza": "N3WDuP98Bnrwu2tYpUafM-TfYb_56roJT61gycGTc9E_6atO5O8Q1pSmNE4hdoO3nCYkXHwqOKxHVvBpLOlONA"
 }
