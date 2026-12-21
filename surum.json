@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.30",
+  "surum": "1.0.31",
   "tarih": "2026-12-21",
-  "dosya": "SheetTech-1.0.30-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.30-Kurulum.exe",
-  "boyut": 13051856,
-  "sha256": "038f608bb262e68eb1df273a7490a8a2762bde2db2b0ef3a4e0486017aa4cbdf",
-  "notlar": "- Astra, dar boşluklara yer açmak için komşu parçaları birlikte kaydırır veya engel olan parçaları başka boşluklara taşımayı dener.\n- Tekrarlı işlerde karşılıklı ve kaydırmalı sıralar denenir. Büyük dairelerin arasında kalan alanlar için küçük parçalar yatay ve dikey sıralarda karşılaştırılır.\n- Karma siparişlerde büyük partilerin açı araması daha erken başlar. Kısa aramalarda tamamlanan yoğun dizimler daha erken sonuçlanabilir.\n- Gönder adımındaki deneysel Fagor 8070 çıktısına iki isteğe bağlı NC başlığı eklendi. Varsayılan başlık korundu. Yeni başlıkları makine uygunluğu doğrulanana kadar yalnızca simülasyonda kullanın.",
-  "imza": "eAT1tCBArlQ8-KzRBlYyOcciH2t-Wj5GjF00G9Eb-gtk3PBnbKTE7VkAV05cxqY764ny2DKvHeHBwIgrMclbLA"
+  "dosya": "SheetTech-1.0.31-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.31-Kurulum.exe",
+  "boyut": 13149233,
+  "sha256": "cfc5a7d0b707cd43d7a4a104b0da6835b2014270e48ba67bc820c0aaa44d08d4",
+  "notlar": "- Astra, arama süresini daha iyi sonuç veren yerleşim yöntemlerine göre dağıtır. Bütün parçalar sığdığında ve izin verilen açılarda daha kısa bir dizim mümkün görünmediğinde küçük siparişleri erken bitirebilir.\n- Kavisli parçalar ve takımlar için karşılıklı, iç içe ve kaydırmalı sıraları daha erken dener. Eğik çizimlerde parçanın kendi kenarlarına göre uygun açıları arar.\n- Sacın ortasındaki ve kenarlarındaki boşluklar için komşu parçaları yeniden yerleştirmeyi, son sırayı kısaltmayı ve farklı parçaları birlikte döndürmeyi dener.\n- Uygun iç boşlukları değerlendirirken parçanın dış sınırını ve deliğin iç sınırını ayrı ayrı denetler.",
+  "imza": "YhfcJs_3EuhLQ5X2xfAYr8bB6-x6TkA74BFoNiktRGxf7pg9n3UMU1K6hC03rEQAGbx1KOVHjfFm715aFEvnnw"
 }
