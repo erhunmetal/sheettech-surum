@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.28",
-  "tarih": "2026-12-20",
-  "dosya": "SheetTech-1.0.28-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.28-Kurulum.exe",
-  "boyut": 7067983,
-  "sha256": "6056670d8ae5ecd78c5e1101aeeb9dc32944a4d133f40e109be1ff25d08b5b61",
-  "notlar": "- İlk dizimden sonra Otomatik diz düğmesi Baştan diz olarak değişir. Yeni arama kilitli parçaları yerinde tutar ve diğer parçaları sıfırdan yerleştirir. Eksikleri diz mevcut yerleşimi korur.\n- Astra her yeni aramada farklı parça sıralarını ve boşluk doldurma seçeneklerini dener. Bu işlem hızlı dizimde ve takım adedi girilen işlerde de geçerlidir.\n- Önizleme yalnızca devam eden aramanın sonuçlarını gösterir. Aynı yerleşim yeniden bulunursa veya daha az parça sığarsa ekranda bilgi verilir. Önceki dizime Ctrl+Z ile dönebilirsiniz.",
-  "imza": "B6AD51EExYd50HWU-6bVFZOTBYDmQrvRXrzZlHWp2TaR7k9qcr5JmxOShzycBkwiCpcLXgNwoy18Q2QG-GJ-Wg"
+  "surum": "1.0.29",
+  "tarih": "2026-12-21",
+  "dosya": "SheetTech-1.0.29-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.29-Kurulum.exe",
+  "boyut": 12923259,
+  "sha256": "db394ab569b2689124a8add3069d32540c423e5ae240bc00ebb5ff22e5744d1f",
+  "notlar": "- Hazırla adımında her sacı en, boy, kalınlık ve adetle ekleyebilirsiniz. Otomatik ve elle dizim, parçaları uygun kalınlıktaki saclara yerleştirir.\n- Eskiz ile yeni parçalar çizebilir, ölçüleri birlikte değiştirebilir ve çizimi kaydedip dizebilirsiniz. DXF ve DWG dosyalarını açabilir ve dışa aktarabilirsiniz.\n- İçe aktarılan parçalarda dosya adındaki kalınlık okunur. Kütüphanedeki parçaları düzenleyebilir ve lazer markalama yazısı ekleyebilirsiniz.\n- Astra boşlukları doldurmak için farklı açıları ve yerleşimleri dener. Durdur düğmesi o ana kadar doğrulanan en iyi dizimi korur.\n- Parça, sac ve fire ağırlıklarını görebilirsiniz. PDF föyleri SheetTech logosu, Inter yazı tipi ve daha küçük başlıklarla yenilendi.",
+  "imza": "BTm2XnDFtoCScCZ_GXWUy9xJuxOfjZQS6gNWxclKSgqGQj15Iza8Q76bzyhQlwnEtQW9sGk_a-acOQSiXmCSKQ"
 }
