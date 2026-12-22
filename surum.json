@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.31",
-  "tarih": "2026-12-21",
-  "dosya": "SheetTech-1.0.31-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.31-Kurulum.exe",
-  "boyut": 13149233,
-  "sha256": "cfc5a7d0b707cd43d7a4a104b0da6835b2014270e48ba67bc820c0aaa44d08d4",
-  "notlar": "- Astra, arama süresini daha iyi sonuç veren yerleşim yöntemlerine göre dağıtır. Bütün parçalar sığdığında ve izin verilen açılarda daha kısa bir dizim mümkün görünmediğinde küçük siparişleri erken bitirebilir.\n- Kavisli parçalar ve takımlar için karşılıklı, iç içe ve kaydırmalı sıraları daha erken dener. Eğik çizimlerde parçanın kendi kenarlarına göre uygun açıları arar.\n- Sacın ortasındaki ve kenarlarındaki boşluklar için komşu parçaları yeniden yerleştirmeyi, son sırayı kısaltmayı ve farklı parçaları birlikte döndürmeyi dener.\n- Uygun iç boşlukları değerlendirirken parçanın dış sınırını ve deliğin iç sınırını ayrı ayrı denetler.",
-  "imza": "YhfcJs_3EuhLQ5X2xfAYr8bB6-x6TkA74BFoNiktRGxf7pg9n3UMU1K6hC03rEQAGbx1KOVHjfFm715aFEvnnw"
+  "surum": "1.0.32",
+  "tarih": "2026-12-22",
+  "dosya": "SheetTech-1.0.32-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.32-Kurulum.exe",
+  "boyut": 13559799,
+  "sha256": "d0a6516aeb04fdeca6ce7393d96db2fdf908878c252f54e9e4d9f817034da265",
+  "notlar": "- Astra tek saclık siparişlerde bütün sacı birlikte arıyor (bölüm 4, \"Bütün sacı birlikte arama\"). Bütün parçaları aynı anda azar azar kaydırıp döndürerek sıkıştırıyor; sığmayan parçalar için birkaç parçayı söküp başka boşluklara yerleştiriyor. Önceki yöntemler de yanında çalışıyor ve ekranda ikisinin en iyisi görünüyor. Birçok işte aynı sürede daha çok parça sığıyor veya kullanılan boy kısalıyor.\n- Seri ve karma işlerde sac, birbirinden farklı sıra desenlerine bölünerek de deneniyor. L gibi girintili parçalar girintinin iki kenarına birden yanaşabiliyor.\n- Bütün parçalar sığdığında arama, daha kısa bir dizim beklenmiyorsa düşünme süresi dolmadan bitiyor. Önceden birkaç saniyede biten çok parçalı işlerde arama artık boyu kısaltmaya devam ediyor ve daha uzun sürebiliyor. Durdur her an o ana kadarki en iyi dizimi verir. Eksik parça varken süre sonuna kadar kullanılıyor.\n- Yeni arama, parça aralığı girilmiş ve en çok 1.500 parçalı tek saclık işlerde çalışıyor. Birden çok saca dizimde, ortak kesimde ve takım adedi girilen işlerde arama önceki gibi.",
+  "imza": "Sp1Kt-7icbt9z-l_F0ZjvgkknzG93-DbnHT2qZDxNO3Gfoubo0jamPIQyNUXKjmC08OjVKX-CnZWPjJ34IWa9g"
 }
