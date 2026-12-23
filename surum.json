@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.32",
-  "tarih": "2026-12-22",
-  "dosya": "SheetTech-1.0.32-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.32-Kurulum.exe",
-  "boyut": 13559799,
-  "sha256": "d0a6516aeb04fdeca6ce7393d96db2fdf908878c252f54e9e4d9f817034da265",
-  "notlar": "- Astra tek saclık siparişlerde bütün sacı birlikte arıyor (bölüm 4, \"Bütün sacı birlikte arama\"). Bütün parçaları aynı anda azar azar kaydırıp döndürerek sıkıştırıyor; sığmayan parçalar için birkaç parçayı söküp başka boşluklara yerleştiriyor. Önceki yöntemler de yanında çalışıyor ve ekranda ikisinin en iyisi görünüyor. Birçok işte aynı sürede daha çok parça sığıyor veya kullanılan boy kısalıyor.\n- Seri ve karma işlerde sac, birbirinden farklı sıra desenlerine bölünerek de deneniyor. L gibi girintili parçalar girintinin iki kenarına birden yanaşabiliyor.\n- Bütün parçalar sığdığında arama, daha kısa bir dizim beklenmiyorsa düşünme süresi dolmadan bitiyor. Önceden birkaç saniyede biten çok parçalı işlerde arama artık boyu kısaltmaya devam ediyor ve daha uzun sürebiliyor. Durdur her an o ana kadarki en iyi dizimi verir. Eksik parça varken süre sonuna kadar kullanılıyor.\n- Yeni arama, parça aralığı girilmiş ve en çok 1.500 parçalı tek saclık işlerde çalışıyor. Birden çok saca dizimde, ortak kesimde ve takım adedi girilen işlerde arama önceki gibi.",
-  "imza": "Sp1Kt-7icbt9z-l_F0ZjvgkknzG93-DbnHT2qZDxNO3Gfoubo0jamPIQyNUXKjmC08OjVKX-CnZWPjJ34IWa9g"
+  "surum": "1.0.33",
+  "tarih": "2026-12-23",
+  "dosya": "SheetTech-1.0.33-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.33-Kurulum.exe",
+  "boyut": 13742543,
+  "sha256": "267f9e0afc4c3fdf6e020f50c6c559035ee5da21acef69f3919e2b6cd0786fc7",
+  "notlar": "- Adetleri takım oranıyla girilen işlerde (`*1`, `*2`) Astra artık bütün sacı birlikte arıyor (bölüm 4, \"Takım oranlı işlerde bütün sacı birlikte arama\"). Saca bir takım daha ekleyip bütün parçaları birlikte kaydırıp döndürerek sığdırmaya çalışıyor, bulduğu en sık sütunu da sac boyunca tekrarlıyor. Birçok işte aynı sürede sacdan daha çok takım çıkıyor. Büyük eğrili parçalarda fark belirgin.\n- Bu arama, arama süresi 15 saniye veya daha uzunken çalışıyor ve süreyi sonuna kadar kullanıyor. Birden çok sac varsa bulunan en iyi sac tekrarlanıyor.\n- Bir sacda binlerce küçük parça olan oranlı işlerde arama, girilen süreyi artık uzun uzun aşmıyor.\n- Parça aralığını ince konturlarla denetleyip düzelten son adım, birden çok saclı dizimlerde de her sac için çalışıyor.",
+  "imza": "I_O2G4MHTUserA5AYu7C4lRRnQzDkRMQ-g231vYPeK49uHDI6OiXTzDg1shabGNBtajtjpV1KQGTzdW1TURNlQ"
 }
