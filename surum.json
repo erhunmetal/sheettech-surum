@@ -1,10 +1,10 @@
 {
-  "surum": "1.0.33",
-  "tarih": "2026-12-23",
-  "dosya": "SheetTech-1.0.33-Kurulum.exe",
-  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.33-Kurulum.exe",
-  "boyut": 13742543,
-  "sha256": "267f9e0afc4c3fdf6e020f50c6c559035ee5da21acef69f3919e2b6cd0786fc7",
-  "notlar": "- Adetleri takım oranıyla girilen işlerde (`*1`, `*2`) Astra artık bütün sacı birlikte arıyor (bölüm 4, \"Takım oranlı işlerde bütün sacı birlikte arama\"). Saca bir takım daha ekleyip bütün parçaları birlikte kaydırıp döndürerek sığdırmaya çalışıyor, bulduğu en sık sütunu da sac boyunca tekrarlıyor. Birçok işte aynı sürede sacdan daha çok takım çıkıyor. Büyük eğrili parçalarda fark belirgin.\n- Bu arama, arama süresi 15 saniye veya daha uzunken çalışıyor ve süreyi sonuna kadar kullanıyor. Birden çok sac varsa bulunan en iyi sac tekrarlanıyor.\n- Bir sacda binlerce küçük parça olan oranlı işlerde arama, girilen süreyi artık uzun uzun aşmıyor.\n- Parça aralığını ince konturlarla denetleyip düzelten son adım, birden çok saclı dizimlerde de her sac için çalışıyor.",
-  "imza": "I_O2G4MHTUserA5AYu7C4lRRnQzDkRMQ-g231vYPeK49uHDI6OiXTzDg1shabGNBtajtjpV1KQGTzdW1TURNlQ"
+  "surum": "1.0.34",
+  "tarih": "2026-12-24",
+  "dosya": "SheetTech-1.0.34-Kurulum.exe",
+  "adres": "https://raw.githubusercontent.com/erhunmetal/sheettech-surum/main/SheetTech-1.0.34-Kurulum.exe",
+  "boyut": 13849871,
+  "sha256": "fadbdfbb31052dd8c04a5093a9f3bbfdead8f5c05ba6c27648a9028e609c0851",
+  "notlar": "- Tek saclık, sabit adetli işlerde Astra önce büyük parçaların deliklerini küçük parçalarla dolduruyor (bölüm 4, \"Önce delikler dolar\"). Delikli büyük parçaların sacı doldurduğu işlerde dışarıda daha az parça kalıyor.\n- Büyük parçaların sığmakta zorlandığı işlerde arama bir süre önce büyükleri, sonra aralarına küçükleri yerleştiriyor. En çok 200 parçalı işlerde, parçaların yalnız yan sınırlarıyla çalışan hızlı bir kurucu da deneniyor.\n- Bütün parçaları alan bir dizim bulunduğu halde son kesin ölçüde tutmadığı için bir iki parça dışarıda kalabiliyordu. Bu dizimler, sacı 5 mm'den az aşanlarla birlikte, artık daha özenli bir son adımla bitiriliyor.",
+  "imza": "IlkyH2rrUUVrlauUQnlBs-AnM-XIxJU3ticeIr9ylo0qLPcjCSiuaBtKSBGkf_GcJCaOP-OUDq4Rf0WyY3vr8w"
 }
